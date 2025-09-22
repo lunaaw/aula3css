@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Smooch+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Marchen&display=swap');
+body{
+  font-family:Georgia, 'Times New Roman', Times, serif;/*tem que deixar todos iguais*/
+  }
+h1,h2{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  
+}
+#title{
+  margin-left: 700px;
+}
+.box1{
+ background-color: rgb(245, 165, 231);
+ color:rgb(56, 0, 107);
+ width:600px;
+ height: 400px;;
+ margin-left:400px;
+ padding: 50px;
+ font-family: "Smooch Sans", sans-serif;
+ font-optical-sizing: auto;
+ font-weight: 400;
+ font-style: normal;
+}
+.box2{
+  background-color: rgb(145, 105, 197);
+  color: rgb(0, 0, 0);
+  width:600px;
+  height: 400px;;
+  margin-left:400px;
+  padding: 50px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+ 
+}
+.box3{
+  background-color: rgb(161, 240, 174);
+  color: rgb(0, 0, 0);
+  width:600px;
+  height: 400px;;
+  margin-left:400px;
+  padding: 50px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  font-family: "Noto Sans Marchen", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.gato{
+  font-size: 20px;
+  font-style: italic;
+  text-decoration: overline;
+  text-align: justify;
+  text-indent: 30px;
+  /*medidas de fonte
+  (px,cm,mm,em,vw,vh,%)
+  os mais utilizados são px e em*/
+}
+.cachorro{
+  font-size: 1em;
+}

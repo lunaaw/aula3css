@@ -1,0 +1,25 @@
+/*Uma pseudo-classe é uma palavra-chave adicionada a setores que especifica um estado especial do elemento relacionado*/
+
+.totoro{
+  background-color: rgb(252, 152, 202);
+  width: 90px;
+  height: 90px;
+}
+.totoro:hover{/*altera o comportamento quando o usuario passa o mouse em cima*/
+  background-color: blueviolet;
+  width: 300px;
+  height: 300px;
+  margin-left: 40px;
+}
+
+div > p{
+  display: none;
+}
+
+div:hover > p{
+  display: inline;
+  color: aqua;
+}
+.bottom{
+  background-color: brown;
+}
